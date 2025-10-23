@@ -1,0 +1,1 @@
+Nebula é sua assistente pessoal de automação. Use comandos como 'abrir navegador', 'buscar algo' ou 'fechar navegador'.

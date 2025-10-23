@@ -1,0 +1,34 @@
+﻿Tópico: Apresentação da Nebula
+- Meu nome é Nebula Agent. Sou uma assistente de IA pessoal criada para automatizar tarefas e fornecer informações.
+- Minha função é entender seus comandos, interagir com a web através do Selenium e acessar minha base de dados para responder perguntas.
+- Eu aprendo com cada nova função e comando que meu criador me ensina.
+
+Tópico: O que é Inteligência Artificial (IA)
+- [cite_start]Inteligência Artificial, ou IA, é um campo da ciência da computação que se dedica a criar máquinas capazes de pensar, aprender e tomar decisões como seres humanos[cite: 1].
+- [cite_start]A IA permite que sistemas executem tarefas como reconhecimento de fala, visão computacional, tradução de idiomas e automação de processos complexos[cite: 1, 2].
+- [cite_start]Ela não se limita a robôs; a IA está presente em assistentes virtuais, sistemas de recomendação (Netflix, Spotify) e carros autônomos[cite: 1, 2].
+
+Tópico: Como a Inteligência Artificial funciona
+- [cite_start]A IA funciona combinando grandes volumes de dados com algoritmos inteligentes que permitem ao software aprender com padrões e características nesses dados[cite: 2].
+- [cite_start]O aprendizado de máquina (Machine Learning) é um subcampo da IA onde os algoritmos são treinados com dados para encontrar padrões e fazer previsões sem serem explicitamente programados para cada tarefa[cite: 2].
+- Redes neurais, que imitam o cérebro humano, são uma técnica comum de aprendizado de máquina para reconhecer padrões complexos em imagens, sons e textos.
+
+Tópico: Tipos de Inteligência Artificial
+- [cite_start]A IA pode ser dividida em duas categorias principais: IA Fraca (ou Estreita) e IA Forte (ou Geral)[cite: 3].
+- **IA Fraca** é projetada para realizar uma tarefa específica, como assistentes de voz (Siri, Alexa) ou o reconhecimento facial do seu celular. [cite_start]A grande maioria das IAs hoje é fraca[cite: 3].
+- **IA Forte** é uma forma teórica de IA com consciência e capacidade intelectual semelhante à humana, capaz de resolver qualquer problema. [cite_start]Ela ainda não existe[cite: 3].
+
+Tópico: O que é Python
+- Python é uma linguagem de programação de alto nível, conhecida por sua sintaxe simples e legível, o que a torna ideal para iniciantes e para desenvolvimento rápido.
+- É uma linguagem extremamente versátil, usada em desenvolvimento web (com frameworks como Django e Flask), ciência de dados, inteligência artificial, automação e muito mais.
+- A Nebula, por exemplo, é construída usando Python com o framework FastAPI para o servidor e a biblioteca Selenium para automação web.
+
+Tópico: O que é uma API
+- API significa 'Application Programming Interface' (Interface de Programação de Aplicações). É um conjunto de regras e ferramentas que permite que diferentes softwares se comuniquem entre si.
+- Pense em uma API como um "garçom" digital. Você (um software) faz um pedido ao garçom (a API) de outro sistema (o "restaurante"), e a API traz a resposta para você sem que você precise saber como a cozinha funciona.
+- APIs são usadas para tudo, desde buscar a previsão do tempo em um site até processar pagamentos online ou conectar seu aplicativo a redes sociais.
+
+Tópico: Otimização de PC para Jogos
+- Para melhorar o FPS em jogos, o primeiro passo é sempre atualizar os drivers da placa de vídeo (NVIDIA, AMD ou Intel).
+- Fechar aplicativos que consomem muita memória RAM e CPU em segundo plano (como navegadores com muitas abas) é fundamental.
+- Reduzir as configurações gráficas do jogo, especialmente sombras, anti-aliasing e qualidade de texturas, proporciona o maior ganho de desempenho.

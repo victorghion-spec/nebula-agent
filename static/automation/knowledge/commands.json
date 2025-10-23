@@ -1,0 +1,14 @@
+{
+  "open_browser": {
+    "description": "Abre o navegador padrão.",
+    "action": "os.system('start chrome')"
+  },
+  "show_time": {
+    "description": "Mostra o horário atual.",
+    "action": "datetime.datetime.now().strftime('%H:%M:%S')"
+  },
+  "greet_user": {
+    "description": "Sauda o usuário.",
+    "action": "return 'Olá! Eu sou a Nebula. Em que posso te ajudar hoje?'"
+  }
+}

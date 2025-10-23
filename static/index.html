@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Agent v4.4</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; overflow: hidden; }
+        body { font-family: system-ui, sans-serif; background: linear-gradient(135deg, #021a1a 0%, #0d2e2b 100%); display: flex; justify-content: center; align-items: center; color: #eafef7; padding: 10px; }
+        .container { width: 100%; max-width: 800px; height: 95vh; background: rgba(10, 38, 35, 0.9); border-radius: 20px; border: 1px solid rgba(46, 222, 168, 0.3); box-shadow: 0 0 60px rgba(46, 222, 168, 0.2); display: flex; flex-direction: column; overflow: hidden; }
+        .header { background: linear-gradient(135deg, rgba(46, 222, 168, 0.2), rgba(20, 88, 70, 0.3)); padding: 15px; text-align: center; border-bottom: 1px solid rgba(46, 222, 168, 0.3); display: flex; align-items: center; justify-content: center; gap: 15px; }
+        .header .logo { height: 32px; /* Define o tamanho da logo */ }
+        .header h1 { font-size: 28px; background: linear-gradient(135deg, #69ffdb, #2edda8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .header p { font-size: 14px; color: rgba(234, 254, 247, 0.8); }
+        .chat-box { flex-grow: 1; overflow-y: auto; padding: 20px; }
+        .input-area { padding: 15px; background: rgba(7, 27, 24, 0.9); border-top: 1px solid rgba(46, 222, 168, 0.3); display: flex; gap: 10px; }
+        input { flex: 1; padding: 12px 20px; background: rgba(13, 46, 42, 0.8); border: 2px solid rgba(46, 222, 168, 0.4); border-radius: 25px; color: white; font-size: 16px; outline: none; }
+        button { padding: 12px 25px; background: linear-gradient(135deg, #2edda8, #25a17c); border: none; border-radius: 25px; color: #002b22; font-size: 16px; font-weight: bold; cursor: pointer; }
+        /* Restante do CSS... */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="/static/img/nebula_logo.png" alt="Nebula Logo" class="logo">
+            <div>
+                <h1>Nebula Agent v4.4</h1>
+                <p>Sua Assistente de Automação Inteligente</p>
+            </div>
+        </div>
+        <div class="chat-box" id="chatBox"><div class="message bot-msg"><div class="bubble">Olá! Sou a Nebula ...</div></div></div>
+        <form class="input-area" id="chatForm">
+            <input type="text" id="userInput" placeholder="Digite sua mensagem..." autocomplete="off">
+            <button type="submit" id="sendBtn">Enviar</button>
+        </form>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Script do chat (sem alterações)
+            const chatForm = document.getElementById('chatForm'), chatBox = document.getElementById('chatBox'), userInput = document.getElementById('userInput');
+            const addMessage = (text, isUser = false) => { const msgDiv = document.createElement('div'); msgDiv.className = 'message ' + (isUser ? 'user-msg' : 'bot-msg'); msgDiv.innerHTML = '<div class="bubble">' + text.replace(/\n/g, '<br>') + '</div>'; chatBox.appendChild(msgDiv); chatBox.scrollTop = chatBox.scrollHeight; }
+            const handleSendMessage = async (event) => { event.preventDefault(); const message = userInput.value.trim(); if (!message) return; addMessage(message, true); userInput.value = ''; try { const response = await fetch('/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message }) }); const data = await response.json(); addMessage(data.reply); } catch (error) { addMessage(' Erro de conexão.'); } userInput.focus(); }
+            chatForm.addEventListener('submit', handleSendMessage);
+            userInput.focus();
+        });
+    </script>
+</body>
+</html>

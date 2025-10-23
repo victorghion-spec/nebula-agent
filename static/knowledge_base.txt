@@ -1,0 +1,11 @@
+Tópico: Automação Web
+- Abrir navegador
+- Clicar em botão
+- Preencher campo
+- Buscar no Google
+- Entrar em site
+
+Tópico: Sistema
+- Encerrar navegador
+- Ver status da automação
+- Recarregar agente
